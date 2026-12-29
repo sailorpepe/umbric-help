@@ -1,0 +1,28 @@
+/* Umbric's help and privacy pages. One stylesheet, no scripts, nothing fetched from anywhere else:
+   an app that says nothing leaves your phone cannot have a page that reports who read it. */
+*,*::before,*::after{box-sizing:border-box}
+:root{--bg:#0B0D0E;--card:#14171A;--line:#24282C;--ink:#F5F3EF;--mut:#A3A8AD;--amber:#F2A93B;--deep:#EA901D;--red:#E74C45}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{padding:2.6rem 0 1.4rem;text-align:center;background:radial-gradient(75% 90% at 50% 0,rgba(242,169,59,.16),transparent 70%)}
+header img{width:92px;height:92px;border-radius:22px;border:1px solid var(--line)}
+.name{font:700 1.15rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.42em;margin:1.1rem -.42em 0 0}
+h1{font-size:clamp(1.9rem,8vw,2.7rem);line-height:1.08;letter-spacing:-.02em;margin:.7rem 0 .5rem;text-wrap:balance}
+header p{color:var(--mut);margin:0 auto;max-width:30rem;text-wrap:pretty}
+nav{display:flex;justify-content:center;gap:.5rem;margin-top:1.3rem}
+nav a{color:var(--mut);text-decoration:none;padding:.55rem 1.1rem;border-radius:99px;font-weight:600;font-size:.95rem}
+nav a[aria-current]{background:linear-gradient(#FFC86A,var(--deep));color:#1b1206}
+h2{font-size:1.35rem;letter-spacing:-.01em;margin:2.4rem 0 .8rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.1rem 1.2rem;margin:.75rem 0}
+.card h3{margin:0 0 .25rem;font-size:1.05rem}.card p{margin:0;color:var(--mut)}.card p+p{margin-top:.6rem}
+.card.red{border-color:rgba(231,76,69,.55)}.card.red h3{color:#FF7A72}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1rem 1.2rem 1rem 4.1rem;margin:.6rem 0;color:var(--mut)}
+ol.steps li b{color:var(--ink);display:block}
+ol.steps li::before{content:counter(s);position:absolute;left:1.05rem;top:1rem;width:2.15rem;height:2.4rem;display:grid;place-items:center;font-weight:800;color:#1b1206;background:linear-gradient(#FFC86A,var(--deep));clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+ul.no{list-style:none;margin:0;padding:0}ul.no li{padding:.75rem 0 .75rem 1.7rem;border-bottom:1px solid var(--line);position:relative;color:var(--mut)}ul.no li:last-child{border:0}ul.no li::before{content:"";position:absolute;left:0;top:1.42rem;width:.9rem;height:2px;background:var(--amber)}ul.no b{color:var(--ink)}
+.big{font-size:1.2rem;line-height:1.4;color:var(--ink);margin:0}
+a{color:var(--amber)}
+.mail{display:block;text-align:center;font-weight:700;text-decoration:none;color:#1b1206;background:linear-gradient(#FFC86A,var(--deep));border-radius:99px;padding:.95rem 1rem;margin:1rem 0}
+footer{color:var(--mut);font-size:.88rem;text-align:center;padding:2.4rem 0 3rem}
