@@ -15,10 +15,11 @@ Store yet.
 
 ## What it does
 
-- **Lens finder:** the flash blinks, and a camera lens shines back. From the side it goes dark.
+- **Lens finder:** one picture with the flash and one without, from 6 to 10 inches away. What shines back is shown large,
+  and you say if it looks like a lens.
 - **Network:** cameras, video doorbells and recorders on the Wi-Fi you are connected to.
 - **Trackers and ultrasonic:** tracking tags near you, and sounds too high to hear that follow a phone.
-- **Infrared:** the light of night-vision cameras in a dark room.
+- **Infrared:** the light of night-vision cameras in a dark room. You can't see it, the iPhone's camera can.
 - **Your apps:** which ones used the camera, the microphone and your location, from the iPhone's own log.
 
 ## What it does not do
